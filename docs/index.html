@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Wrapped: what the public saw of your Hyperliquid wallet</title>
+<meta name="description" content="Paste a Hyperliquid address and get seven shareable story cards showing what anyone could see: public volume, copy-trader mirroring, liquidation prices and your biggest exposed position. Plus Hunted, a series on public whale hunts. Independent research by @paradotsol.">
+<meta property="og:title" content="Privacy Wrapped: your Hyperliquid year, as everyone else saw it">
+<meta property="og:description" content="Seven story cards from public Hyperliquid data. Independent research by @paradotsol, not an official Avail or ShieldTX asset.">
+<meta property="og:image" content="https://prafullj0shi.github.io/privacy-wrapped/social-preview.png">
+<meta property="og:url" content="https://prafullj0shi.github.io/privacy-wrapped/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@paradotsol">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span>Privacy Wrapped · Hunted</span><span><a href="#samples">Samples</a><a href="#method">Method</a><a href="#hunted">Hunted</a><a href="https://github.com/PrafullJ0shi/privacy-wrapped">Code</a></span></div>
+
+  <h1>Your trading, as everyone else saw it.</h1>
+  <p class="lede">Every Hyperliquid fill, position and liquidation price is public while it happens. Paste an address to get seven story cards (1080 × 1350) showing what anyone could read about it, for free.</p>
+  <p class="note">Independent research by Prafull Joshi (<a href="https://x.com/paradotsol">@paradotsol</a>). Not an official Avail or ShieldTX asset. Your browser asks the public Hyperliquid info API directly. Nothing is sent anywhere else and nothing is stored.</p>
+
+  <form id="form" autocomplete="off">
+    <input id="addr" type="text" placeholder="0x… Hyperliquid address" spellcheck="false" aria-label="Hyperliquid address">
+    <button type="submit">Make my cards</button>
+    <label class="file btn alt">Load wrapped.json<input id="json" type="file" accept="application/json"></label>
+  </form>
+  <div id="status" role="status"></div>
+  <div id="cards" class="row"></div>
+  <button id="dl" class="alt" hidden>Download all seven</button>
+
+  <h2 id="samples">Three sample sets</h2>
+  <p>Built with the CLI from public fills, 19 October to 17 November 2026, for three wallets from a screened group of 1,915 profitable Hyperliquid traders. The wallets aren't named. Click a card to open it full size.</p>
+  <div id="sample-list"></div>
+
+  <h2 id="method">How the numbers are made</h2>
+  <table>
+    <tr><th>Card</th><th>Figure</th><th>Rule</th></tr>
+    <tr><td>02</td><td>Public volume</td><td>Sum of price × size over perp fills. Fills come from the info API (<code>userFillsByTime</code>) in the browser, or from Hydromancer Reservoir parquet files in the CLI.</td></tr>
+    <tr><td>03</td><td>Mirrored within 60 s</td><td>A copier is a wallet that opened the same coin and side from flat within 60 s of your opening fill at least 10 times, and at least 3× more often than two chance baselines: 60 s <em>before</em> you, and your times shifted by 1 hour. A mirrored placebo test (before beats after) estimates false positives. The card counts your entries matched by copiers. These rules were fixed before any results, in <a href="https://github.com/PrafullJ0shi/shieldtx-unlinkability">shieldtx-unlinkability</a> research/11.</td></tr>
+    <tr><td>04</td><td>Fastest copier</td><td>The lowest median lag among your copiers. Lag is the follower's first fill minus yours.</td></tr>
+    <tr><td>05</td><td>Liquidation prices</td><td>Browser: open positions over $1,000 that show a <code>liquidationPx</code> in <code>clearinghouseState</code> right now. CLI samples: positions opened from flat, plus the Reservoir position snapshots from 1 and 17 Nov 2026.</td></tr>
+    <tr><td>06</td><td>Biggest exposed position</td><td>The largest absolute position after any fill, rebuilt as start position plus signed fill size, times price.</td></tr>
+  </table>
+  <p class="note">The browser can't download full-market fills, so for a pasted address cards 03 and 04 show the market-wide study instead (1,673 copier pairs on 175 leaders; median copier lag 7.4 s). To get your own copier count, run <code>python -m wrapped.cli 0xYOU --fills "fills_*.parquet"</code> and load the <code>wrapped.json</code> it writes.</p>
+
+  <h2 id="hunted">Hunted</h2>
+  <p>A weekly thread series on public, well-reported Hyperliquid whale hunts. Each episode has charts rebuilt from public fills, a source list and a closing lesson. Four episodes are ready. None has been posted.</p>
+  <div class="ep"><div class="num">01</div><div><h3><a href="https://github.com/PrafullJ0shi/privacy-wrapped/blob/main/hunted/episodes/ep01-the-short-everyone-could-see.md">The short everyone could see</a></h3><p>March 2025. A 40x BTC short with a public liquidation price, and a public call to hunt it. Rebuilt from the wallet's 43,914 BTC fills: the short peaked at 6,211 BTC and was never liquidated.</p><img src="hunted/charts/ep1-hyperbear-short.png" alt="BTC price and the short rebuilt from fills, 14 to 19 March 2025" loading="lazy"></div></div>
+  <div class="ep"><div class="num">02</div><div><h3><a href="https://github.com/PrafullJ0shi/privacy-wrapped/blob/main/hunted/episodes/ep02-a-billion-dollar-long-in-public.md">A $1.25B long, in public, to the last fill</a></h3><p>May 2025. James Wynn's 11,588 BTC long, rebuilt to the coin, and 10 forced closes totalling 2,914 BTC between 27 and 31 May.</p><img src="hunted/charts/ep2-wynn-long.png" alt="BTC price and James Wynn's long rebuilt from public fills" loading="lazy"></div></div>
+  <div class="ep"><div class="num">03</div><div><h3><a href="https://github.com/PrafullJ0shi/privacy-wrapped/blob/main/hunted/episodes/ep03-ten-october.md">10 October 2025, minute by minute</a></h3><p>$6.80B force-closed on Hyperliquid in the 24 hours after the 20:50 UTC tariff post, $6.66B of it in the first hour, across 38,455 addresses.</p><img src="hunted/charts/ep3-oct10-crash.png" alt="BTC one-minute price and liquidations per five minutes on 10 October 2025" loading="lazy"></div></div>
+  <div class="ep"><div class="num">04</div><div><h3><a href="https://github.com/PrafullJ0shi/privacy-wrapped/blob/main/hunted/episodes/ep04-liquidated-in-public.md">Liquidated in public, again and again</a></h3><p>October to November 2026. 1,650 ETH force-sold in 232 fills over two minutes on 15 October, and 20 separate forced closes in six weeks.</p><img src="hunted/charts/ep4-oct15-forced-sale.png" alt="Four forced-sale blocks on 15 October 2026" loading="lazy"></div></div>
+
+  <footer>Privacy Wrapped and Hunted are independent research by Prafull Joshi (@paradotsol). They are not official Avail or ShieldTX assets and are not financial advice. Data: Hyperliquid public API; Hydromancer Reservoir on Hugging Face (CC BY 4.0); Binance public klines. Code: MIT. Fonts: Bricolage Grotesque and IBM Plex Mono (SIL OFL).</footer>
+</div>
+<script src="app.js"></script>
+<script>
+fetch("samples/index.json").then(r => r.json()).then(list => {
+  const box = document.getElementById("sample-list");
+  const m = (x) => { for (const [d, s] of [[1e9,"B"],[1e6,"M"],[1e3,"K"]]) if (x >= d) return "$" + (x/d).toFixed(1) + s; return "$" + Math.round(x); };
+  for (const s of list) {
+    const el = document.createElement("div"); el.className = "sample";
+    el.innerHTML = `<h3>${s.label}</h3><div class="meta"><span><b>${m(s.volume_usd)}</b>public volume</span><span><b>${s.mirrored.toLocaleString("en-US")}</b>entries mirrored within 60 s</span><span><b>${s.copiers}</b>repeat copiers</span><span><b>${s.fastest_s.toFixed(2)} s</b>fastest copier, median</span></div><div class="row">` +
+      [1,2,3,4,5,6,7].map(i => `<a href="samples/${s.slug}/card-0${i}.png"><img src="samples/${s.slug}/card-0${i}.png" alt="${s.label}, card ${i}" loading="lazy"></a>`).join("") + "</div>";
+    box.appendChild(el);
+  }
+});
+</script>
+</body>
+</html>
