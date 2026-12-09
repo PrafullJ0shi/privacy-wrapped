@@ -1,0 +1,129 @@
+{
+ "ep1": {
+  "peak_short_btc": 6210.9,
+  "peak_short_time_utc": "17 Mar 18:13",
+  "fills_btc_14_19_mar": 43914,
+  "btc_high_15m_close": 85120.0,
+  "btc_low_15m_close": 81272.32,
+  "closed_flat_by_utc": "18 Mar 07:12"
+ },
+ "ep2": {
+  "peak_long_btc": 11588.49,
+  "peak_time_utc": "24 May 09:30",
+  "peak_notional_usd": 1258394004,
+  "btc_fills_18_31_may": 295999,
+  "liquidation_events": 10,
+  "liquidated_btc": 2914.31,
+  "liquidated_usd": 308054277,
+  "events": [
+   {
+    "utc": "27 May 01:23",
+    "btc": 1445.5,
+    "usd": 154819005,
+    "avg_px": 107104
+   },
+   {
+    "utc": "30 May 00:57",
+    "btc": 527.29,
+    "usd": 55337152,
+    "avg_px": 104946
+   },
+   {
+    "utc": "30 May 00:58",
+    "btc": 421.83,
+    "usd": 43935932,
+    "avg_px": 104155
+   },
+   {
+    "utc": "30 May 16:33",
+    "btc": 131.52,
+    "usd": 13687788,
+    "avg_px": 104075
+   },
+   {
+    "utc": "30 May 22:44",
+    "btc": 105.21,
+    "usd": 10939350,
+    "avg_px": 103972
+   },
+   {
+    "utc": "30 May 23:01",
+    "btc": 84.17,
+    "usd": 8741520,
+    "avg_px": 103853
+   },
+   {
+    "utc": "30 May 23:18",
+    "btc": 67.34,
+    "usd": 6986728,
+    "avg_px": 103757
+   },
+   {
+    "utc": "31 May 00:19",
+    "btc": 53.87,
+    "usd": 5586485,
+    "avg_px": 103703
+   },
+   {
+    "utc": "31 May 01:34",
+    "btc": 43.1,
+    "usd": 4462488,
+    "avg_px": 103548
+   },
+   {
+    "utc": "31 May 02:53",
+    "btc": 34.48,
+    "usd": 3557828,
+    "avg_px": 103195
+   }
+  ]
+ },
+ "ep3": {
+  "liquidated_usd_24h_after_post": 6797942334,
+  "liquidated_addresses": 38455,
+  "liquidated_long_usd": 6637961996,
+  "liquidation_fills": 374688,
+  "liquidated_usd_first_hour": 6664134023,
+  "adl_fills": 35022,
+  "adl_addresses": 19351,
+  "adl_usd": 2103347292,
+  "adl_window_utc": "21:16\u201321:42 10 Oct",
+  "btc_vwap_2049": 116422,
+  "btc_low_1m_vwap": 102788,
+  "btc_low_time_utc": "21:20",
+  "btc_drop_pct": -11.7
+ },
+ "ep4": {
+  "eth_fills_29sep_9nov": 47251,
+  "liquidation_minutes": 20,
+  "liquidated_eth": 6641.3,
+  "liquidated_usd": 15509776,
+  "start_long_eth": 34870.0,
+  "oct15_forced_eth": 1650.0,
+  "oct15_fills": 232,
+  "oct15_first_utc": "02:22:25",
+  "oct15_last_utc": "02:24:32",
+  "oct15_blocks": [
+   {
+    "utc": "02:22:25",
+    "eth": 380.0,
+    "avg_px": 2379.9
+   },
+   {
+    "utc": "02:23:14",
+    "eth": 270.0,
+    "avg_px": 2374.5
+   },
+   {
+    "utc": "02:24:24",
+    "eth": 200.0,
+    "avg_px": 2355.9
+   },
+   {
+    "utc": "02:24:32",
+    "eth": 800.0,
+    "avg_px": 2331.5
+   }
+  ]
+ }
+}
