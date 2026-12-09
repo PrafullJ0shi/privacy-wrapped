@@ -6,3 +6,4 @@ wrapped-out/
 local/
 *.parquet
 *.duckdb
+hunted/wallets.local.json
