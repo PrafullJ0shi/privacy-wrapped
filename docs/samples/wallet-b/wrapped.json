@@ -1,0 +1,122 @@
+{
+ "label": "Wallet B",
+ "window": "30 days, 19 Oct to 17 Nov 2026",
+ "stats": {
+  "source": "reservoir",
+  "fills": 50339,
+  "volume_usd": 60449443.43185309,
+  "coins": 84,
+  "entries": 3467,
+  "liquidation_fills": 0,
+  "biggest": {
+   "coin": "kPEPE",
+   "side": "short",
+   "notional_usd": 605788.85642,
+   "month": "Oct 2026"
+  },
+  "liq": {
+   "snapshots": [
+    {
+     "file": "positions_2026-11-01.parquet",
+     "with_liq_px": 0,
+     "positions": 0,
+     "notional_usd": 0.0,
+     "closest_liq_pct": null
+    },
+    {
+     "file": "positions_2026-11-17.parquet",
+     "with_liq_px": 0,
+     "positions": 0,
+     "notional_usd": 0.0,
+     "closest_liq_pct": null
+    }
+   ],
+   "with_liq_px": 0,
+   "notional_usd": 0.0,
+   "closest_liq_pct": null
+  }
+ },
+ "copiers": {
+  "leader_entries": 3467,
+  "copiers": 90,
+  "placebo": 6,
+  "copiers_net_of_placebo": 84,
+  "mirrored_entries": 1883,
+  "fastest_copier_median_lag_s": 0.271,
+  "median_copier_lag_s": 0.5992500000000001,
+  "fastest_single_mirror_s": 0.066
+ },
+ "cards": [
+  {
+   "bg": "accent",
+   "kicker": "Hyperliquid, public view",
+   "hero": "Wallet B",
+   "headline": "Your trading, as everyone else saw it.",
+   "body": "30 days, 19 Oct to 17 Nov 2026. Every number on the next five cards was readable by anyone, for free, while it happened.",
+   "source": "Method: prafullj0shi.github.io/privacy-wrapped",
+   "index": "01 / 07",
+   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+  },
+  {
+   "bg": "ink",
+   "kicker": "Volume in public",
+   "hero": "$60.4M",
+   "headline": "traded in plain sight across 84 markets.",
+   "body": "50,339 fills. Each one printed with price, size, side and your address the moment it filled.",
+   "source": "Source: public Hyperliquid fills (Hydromancer Reservoir, CC BY 4.0)",
+   "index": "02 / 07",
+   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+  },
+  {
+   "bg": "paper",
+   "kicker": "Mirrored within 60 seconds",
+   "hero": "1,883",
+   "headline": "times a repeat copier opened your trade right after you.",
+   "body": "90 wallets matched your coin and side within 60 s at least 10 times, and at least 3x more often than chance. The mirrored placebo test flags 6, so about 84 are beyond chance.",
+   "source": "Copier test: shieldtx-unlinkability research/11, rules fixed before results",
+   "index": "03 / 07",
+   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+  },
+  {
+   "bg": "ink",
+   "kicker": "Fastest copier",
+   "hero": "0.27 s",
+   "headline": "median reaction of your fastest repeat copier.",
+   "body": "Its single fastest mirror landed 0.07 s after you. Across all your copiers the median was 0.60 s.",
+   "source": "Lag = follower first fill minus your first fill, same coin and side",
+   "index": "04 / 07",
+   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+  },
+  {
+   "bg": "paper",
+   "kicker": "Liquidation prices",
+   "hero": "3,467",
+   "headline": "positions opened with their risk on show.",
+   "body": "While open, each one exposed entry, size, leverage and its liquidation price on a free public endpoint. Two public snapshots (1 and 17 Nov) caught 0 with a liquidation price set.",
+   "source": "Source: Hyperliquid clearinghouseState; Reservoir position snapshots",
+   "index": "05 / 07",
+   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+  },
+  {
+   "bg": "ink",
+   "kicker": "Biggest exposed position",
+   "hero": "$606K",
+   "headline": "kPEPE short, Oct 2026.",
+   "body": "Size, entry and direction were public while it was open. On Hyperliquid, the bigger the position, the more people are watching it.",
+   "source": "Largest absolute position after any fill, rebuilt from public fills",
+   "index": "06 / 07",
+   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+  },
+  {
+   "bg": "ink",
+   "kicker": "The point",
+   "hero": "Trade without the audience.",
+   "headline": "",
+   "body": "Privacy layers for Hyperliquid, such as ShieldTX, open each position from a fresh wallet with no public link to your deposit, so there is no trail for a copier to follow. Independent research by @paradotsol, not an official Avail asset.",
+   "source": "Method, code and data: prafullj0shi.github.io/privacy-wrapped",
+   "final": true,
+   "index": "07 / 07",
+   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+  }
+ ]
+}

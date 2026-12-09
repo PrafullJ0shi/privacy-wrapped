@@ -1,0 +1,26 @@
+[
+ {
+  "label": "Wallet A",
+  "slug": "wallet-a",
+  "volume_usd": 491437941.7679385,
+  "mirrored": 2250,
+  "copiers": 100,
+  "fastest_s": 0.137
+ },
+ {
+  "label": "Wallet B",
+  "slug": "wallet-b",
+  "volume_usd": 60449443.43185309,
+  "mirrored": 1883,
+  "copiers": 90,
+  "fastest_s": 0.271
+ },
+ {
+  "label": "Wallet C",
+  "slug": "wallet-c",
+  "volume_usd": 11928439.854799999,
+  "mirrored": 552,
+  "copiers": 24,
+  "fastest_s": 1.091
+ }
+]
