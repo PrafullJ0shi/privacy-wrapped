@@ -77,7 +77,7 @@ def build(label, window_label, s, cop, market):
         head = "positions opened with their risk on show."
         snap = liq.get("with_liq_px", 0)
         body = ("While open, each one exposed entry, size, leverage and its liquidation price on a free public endpoint. "
-                f"Two public snapshots (1 and 17 Nov) caught {num(snap)} with a liquidation price set"
+                f"{len(liq.get('snapshots', []))} public position snapshot(s) caught {num(snap)} with a liquidation price set"
                 + (f", the nearest {liq['closest_liq_pct']:.0f}% away." if liq.get("closest_liq_pct") is not None else "."))
     cards.append(dict(bg="paper", kicker="Liquidation prices", hero=hero, headline=head, body=body,
                       source="Source: Hyperliquid clearinghouseState; Reservoir position snapshots"))
