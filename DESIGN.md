@@ -63,4 +63,4 @@ matplotlib, paper background, ink lines 2 px, one accent series or marker per ch
 
 ## Banner and social preview
 
-`docs/banner.svg` and `docs/social-preview.png` (1280 × 640): accent field on the left third with the hero number from the Wallet A sample, title in Bricolage on paper, one line in Plex Mono.
+`docs/banner.png` (1280 × 400) and `docs/social-preview.png` (1280 × 640), drawn by `scripts/build_banner.py` with the bundled fonts so they render the same everywhere: accent field on the left third with the hero number from the Wallet A sample, title in Bricolage on paper, one line in Plex Mono.
