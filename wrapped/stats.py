@@ -45,7 +45,7 @@ def from_reservoir(address, fills_glob, snapshots=(), window=None):
         count(*) FILTER (WHERE is_liquidation AND direction LIKE 'Close%') FROM f""").fetchone()
     entries = con.execute("SELECT count(DISTINCT (coin, t)) FROM f WHERE direction IN ('Open Long','Open Short') AND sp=0").fetchone()[0]
     rows = con.execute("SELECT coin, t, px, CASE WHEN side='buy' THEN sz ELSE -sz END, sp FROM f").fetchall()
-    out = {"source": "reservoir", "fills": int(r[0]), "volume_usd": float(r[1] or 0), "coins": int(r[2]),
+    out = {"source": "reservoir", "fills": int(r[0]), "volume_usd": round(float(r[1] or 0), 2), "coins": int(r[2]),
            "first_ms": r[3], "last_ms": r[4], "entries": int(entries), "liquidation_fills": int(r[5]),
            "biggest": _biggest(rows), "liq": None}
     if snapshots:
