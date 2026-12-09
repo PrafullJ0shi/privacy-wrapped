@@ -1,0 +1,8 @@
+samples.local.json
+__pycache__/
+*.pyc
+.venv/
+wrapped-out/
+local/
+*.parquet
+*.duckdb
