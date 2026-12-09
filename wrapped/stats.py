@@ -62,8 +62,9 @@ def from_reservoir(address, fills_glob, snapshots=(), window=None):
     return out
 
 
-def from_api(address, start_ms, end_ms=None, max_fills=10000):
-    """Fills between start and end (the API serves at most the 10,000 most recent fills per address)."""
+def from_api(address, start_ms, end_ms=None, max_fills=60000):
+    """Fills between start and end, paged forward 2,000 at a time. The API documents a 10,000 most-recent-fills limit;
+    in practice it pages further back, so we page until it stops or max_fills is hit."""
     a = address.lower()
     end_ms = end_ms or int(time.time() * 1000)
     fills, seen, cursor = [], set(), start_ms

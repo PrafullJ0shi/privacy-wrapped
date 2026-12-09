@@ -40,7 +40,10 @@ def main(argv=None):
     else:
         start = int(dt.datetime(a.year, 1, 1, tzinfo=dt.timezone.utc).timestamp() * 1000)
         s = stats.from_api(addr, start)
-        wl = f"{a.year} so far" + (" (latest 10,000 fills)" if s.get("capped") else "")
+        f = lambda ms: dt.datetime.fromtimestamp(ms / 1000, dt.timezone.utc).strftime("%-d %b %Y")
+        wl = (f"{a.year}: public fills from {f(s['first_ms'])} to {f(s['last_ms'])}" if s["first_ms"] else f"{a.year}: no fills found")
+        if s.get("capped"):
+            wl += f" (first {s['fills']:,} fills only)"
     label = a.label or short(addr)
     spec = C.build(label, wl, s, cop, MARKET)
     paths = [render.draw_card(c, os.path.join(a.out, f"card-{i:02d}.png")) for i, c in enumerate(spec, 1)]
