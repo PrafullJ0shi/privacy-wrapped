@@ -119,7 +119,7 @@ function buildCards(label, windowLabel, s, cop) {
     body: "Size, entry and direction were public while it was open. On Hyperliquid, the bigger the position, the more people are watching it.",
     source: "Largest absolute position after any fill, rebuilt from public fills" });
   cards.push({ bg: "ink", kicker: "The point", hero: "Trade without the audience.", headline: "",
-    body: "Privacy layers for Hyperliquid, such as ShieldTX, open each position from a fresh wallet with no public link to your deposit, so there is no trail for a copier to follow. Independent research by @paradotsol, not an official Avail asset.",
+    body: "Privacy layers for Hyperliquid, such as ShieldTX, open each position from a fresh wallet with no public link to your deposit, so a copier can't tell which trades are yours. Independent research by @paradotsol, not an official Avail asset.",
     source: `Method, code and data: ${METHOD_URL}`, final: true });
   cards.forEach((c, i) => { c.index = `${String(i + 1).padStart(2, "0")} / ${String(cards.length).padStart(2, "0")}`; c.footer = FOOTER; });
   return cards;

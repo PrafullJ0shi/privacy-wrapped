@@ -89,7 +89,7 @@ def build(label, window_label, s, cop, market):
                       source="Largest absolute position after any fill, rebuilt from public fills"))
     cards.append(dict(bg="ink", kicker="The point", hero="Trade without the audience.", headline="",
                       body=("Privacy layers for Hyperliquid, such as ShieldTX, open each position from a fresh wallet with no "
-                            "public link to your deposit, so there is no trail for a copier to follow. "
+                            "public link to your deposit, so a copier can't tell which trades are yours. "
                             "Independent research by @paradotsol, not an official Avail asset."),
                       source=f"Method, code and data: {METHOD_URL}", final=True))
     for i, c in enumerate(cards, 1):
