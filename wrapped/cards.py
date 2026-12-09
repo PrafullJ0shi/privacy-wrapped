@@ -60,13 +60,18 @@ def build(label, window_label, s, cop, market):
                           body=f"One in ten reacted within {secs(market['p10_lag_s'])}. Copy bots read the same public feed you trade on.",
                           source="Market study: research/11 m3_value.json"))
     liq = s.get("liq") or {}
-    if s["source"] == "api":
+    if s["source"] == "api" and liq.get("with_liq_px"):
         hero = num(liq.get("with_liq_px", 0))
         head = "liquidation prices on public display right now."
         cl = liq.get("closest_liq_pct")
         body = (f"Worth {money(liq.get('notional_usd'))} in open positions. "
                 + (f"The nearest sits {cl:.1f}% from the mark price. " if cl is not None else "")
                 + f"Over this period you opened {num(s['entries'])} positions, each readable the same way while open.")
+    elif s["source"] == "api":
+        hero = num(s["entries"])
+        head = "positions opened with their risk on show."
+        body = ("While open, each one exposed entry, size, leverage and its liquidation price on a free public endpoint. "
+                "None is open right now, so nothing is on display today.")
     else:
         hero = num(s["entries"])
         head = "positions opened with their risk on show."
