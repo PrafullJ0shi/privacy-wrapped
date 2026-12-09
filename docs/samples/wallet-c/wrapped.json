@@ -92,7 +92,7 @@
    "kicker": "Liquidation prices",
    "hero": "41",
    "headline": "positions opened with their risk on show.",
-   "body": "While open, each one exposed entry, size, leverage and its liquidation price on a free public endpoint. 2 public position snapshot(s) caught 8 with a liquidation price set, the nearest 21% away.",
+   "body": "While open, each one exposed entry, size, leverage and its liquidation price on a free public endpoint. Two public position snapshots caught 8 open with a liquidation price set, the nearest 21% away.",
    "source": "Source: Hyperliquid clearinghouseState; Reservoir position snapshots",
    "index": "05 / 07",
    "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"

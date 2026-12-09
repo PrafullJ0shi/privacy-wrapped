@@ -25,6 +25,10 @@ def secs(s):
     return f"{s:.2f} s" if s < 10 else f"{s:.1f} s"
 
 
+def _snaps(n):
+    return {1: "One public position snapshot", 2: "Two public position snapshots"}.get(n, f"{n} public position snapshots")
+
+
 def build(label, window_label, s, cop, market):
     """s: stats dict, cop: copier dict or None, market: aggregate study figures (used when cop is None)."""
     src_fills = "Source: public Hyperliquid fills" + (" (Hydromancer Reservoir, CC BY 4.0)" if s["source"] == "reservoir" else " (info API)")
@@ -77,7 +81,7 @@ def build(label, window_label, s, cop, market):
         head = "positions opened with their risk on show."
         snap = liq.get("with_liq_px", 0)
         body = ("While open, each one exposed entry, size, leverage and its liquidation price on a free public endpoint. "
-                f"{len(liq.get('snapshots', []))} public position snapshot(s) caught {num(snap)} with a liquidation price set"
+                f"{_snaps(len(liq.get('snapshots', [])))} caught {num(snap)} open with a liquidation price set"
                 + (f", the nearest {liq['closest_liq_pct']:.0f}% away." if liq.get("closest_liq_pct") is not None else "."))
     cards.append(dict(bg="paper", kicker="Liquidation prices", hero=hero, headline=head, body=body,
                       source="Source: Hyperliquid clearinghouseState; Reservoir position snapshots"))
