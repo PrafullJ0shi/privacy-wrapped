@@ -55,7 +55,7 @@
    "body": "30 days, 19 Oct to 17 Nov 2026. Every number on the next five cards was readable by anyone, for free, while it happened.",
    "source": "Method: prafullj0shi.github.io/privacy-wrapped",
    "index": "01 / 07",
-   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+   "footer": "Independent research by Prafull Joshi \u00b7 not an official Avail or ShieldTX asset"
   },
   {
    "bg": "ink",
@@ -65,7 +65,7 @@
    "body": "1,625 fills. Each one printed with price, size, side and your address the moment it filled.",
    "source": "Source: public Hyperliquid fills (Hydromancer Reservoir, CC BY 4.0)",
    "index": "02 / 07",
-   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+   "footer": "Independent research by Prafull Joshi \u00b7 not an official Avail or ShieldTX asset"
   },
   {
    "bg": "paper",
@@ -75,7 +75,7 @@
    "body": "24 wallets matched your coin and side within 60 s at least 10 times, and at least 3x more often than chance. The mirrored placebo test flags 0, so about 24 are beyond chance.",
    "source": "Copier test: shieldtx-unlinkability research/11, rules fixed before results",
    "index": "03 / 07",
-   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+   "footer": "Independent research by Prafull Joshi \u00b7 not an official Avail or ShieldTX asset"
   },
   {
    "bg": "ink",
@@ -85,7 +85,7 @@
    "body": "Its single fastest mirror landed 0.06 s after you. Across all your copiers the median was 4.16 s.",
    "source": "Lag = follower first fill minus your first fill, same coin and side",
    "index": "04 / 07",
-   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+   "footer": "Independent research by Prafull Joshi \u00b7 not an official Avail or ShieldTX asset"
   },
   {
    "bg": "paper",
@@ -95,7 +95,7 @@
    "body": "While open, each one exposed entry, size, leverage and its liquidation price on a free public endpoint. Two public position snapshots caught 8 open with a liquidation price set, the nearest 21% away.",
    "source": "Source: Hyperliquid clearinghouseState; Reservoir position snapshots",
    "index": "05 / 07",
-   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+   "footer": "Independent research by Prafull Joshi \u00b7 not an official Avail or ShieldTX asset"
   },
   {
    "bg": "ink",
@@ -105,18 +105,18 @@
    "body": "Size, entry and direction were public while it was open. On Hyperliquid, the bigger the position, the more people are watching it.",
    "source": "Largest absolute position after any fill, rebuilt from public fills",
    "index": "06 / 07",
-   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+   "footer": "Independent research by Prafull Joshi \u00b7 not an official Avail or ShieldTX asset"
   },
   {
    "bg": "ink",
    "kicker": "The point",
    "hero": "Trade without the audience.",
    "headline": "",
-   "body": "Privacy layers for Hyperliquid, such as ShieldTX, open each position from a fresh wallet with no public link to your deposit, so a copier can't tell which trades are yours. Independent research by @paradotsol, not an official Avail asset.",
+   "body": "Privacy layers for Hyperliquid, such as ShieldTX, open each position from a fresh wallet with no public link to your deposit, so a copier can't tell which trades are yours. Independent research by Prafull Joshi, not an official Avail asset.",
    "source": "Method, code and data: prafullj0shi.github.io/privacy-wrapped",
    "final": true,
    "index": "07 / 07",
-   "footer": "Independent research by @paradotsol \u00b7 not an official Avail or ShieldTX asset"
+   "footer": "Independent research by Prafull Joshi \u00b7 not an official Avail or ShieldTX asset"
   }
  ]
 }

@@ -35,7 +35,7 @@ Each new short he opened afterwards was reported as it happened.
 **7/7**
 The lesson: on a public ledger your positions get read twice, once by the market in real time and again by the internet afterwards. Whoever you are, a big enough wallet ends up with your name attached.
 
-Independent research by @paradotsol. Not an official Avail or ShieldTX post.
+Independent research by Prafull Joshi. Not an official Avail or ShieldTX post.
 
 ## Rebuilt figures (hunted/figures.json, ep3)
 

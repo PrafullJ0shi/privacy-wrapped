@@ -2,7 +2,7 @@
 JavaScript (docs/app.js, function buildCards) so CLI and browser cards match."""
 import datetime as dt
 
-FOOTER = "Independent research by @paradotsol · not an official Avail or ShieldTX asset"
+FOOTER = "Independent research by Prafull Joshi · not an official Avail or ShieldTX asset"
 METHOD_URL = "prafullj0shi.github.io/privacy-wrapped"
 
 
@@ -94,7 +94,7 @@ def build(label, window_label, s, cop, market):
     cards.append(dict(bg="ink", kicker="The point", hero="Trade without the audience.", headline="",
                       body=("Privacy layers for Hyperliquid, such as ShieldTX, open each position from a fresh wallet with no "
                             "public link to your deposit, so a copier can't tell which trades are yours. "
-                            "Independent research by @paradotsol, not an official Avail asset."),
+                            "Independent research by Prafull Joshi, not an official Avail asset."),
                       source=f"Method, code and data: {METHOD_URL}", final=True))
     for i, c in enumerate(cards, 1):
         c["index"] = f"{i:02d} / {len(cards):02d}"

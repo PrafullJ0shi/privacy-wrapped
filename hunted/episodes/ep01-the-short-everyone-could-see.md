@@ -37,7 +37,7 @@ The lesson: on a public ledger, a liquidation price is a published target.
 
 Privacy can't hide that a big position exists. It can cut the link to your wallet's history and your next trade.
 
-Independent research by @paradotsol. Not an official Avail or ShieldTX post.
+Independent research by Prafull Joshi. Not an official Avail or ShieldTX post.
 
 ## Rebuilt figures (hunted/figures.json, ep1)
 

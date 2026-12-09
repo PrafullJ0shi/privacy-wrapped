@@ -1,6 +1,6 @@
 # Design
 
-Two pieces share one look: **Privacy Wrapped**, story cards a Hyperliquid trader can post about their own wallet, and **Hunted**, a weekly thread series about public whale hunts. Both are independent research by Prafull Joshi (@paradotsol). Neither is an official Avail or ShieldTX asset, and every card and chart says so.
+Two pieces share one look: **Privacy Wrapped**, story cards a Hyperliquid trader can post about their own wallet, and **Hunted**, a weekly thread series about public whale hunts. Both are independent research by Prafull Joshi. Neither is an official Avail or ShieldTX asset, and every card and chart says so.
 
 ## Direction
 
@@ -50,12 +50,12 @@ The accent is also a full background on the opening card (ink text on accent). N
 - Hero number below kicker, Bricolage 800. Shrinks until it fits the column.
 - Headline under the number, Bricolage 700 64 px, up to 3 lines.
 - Body under the headline, Plex Mono 30 px, up to 5 lines, muted.
-- Footer from y 1150: 2 px rule, then the source line and `Independent research by @paradotsol · not an official Avail or ShieldTX asset`, Plex Mono 22 px.
+- Footer from y 1150: 2 px rule, then the source line and `Independent research by Prafull Joshi · not an official Avail or ShieldTX asset`, Plex Mono 22 px.
 - Cards alternate ink and paper. Card 1 is accent. Card 7 is ink with the line "Trade without the audience." set as the hero.
 
 ## Charts (Hunted, 1200 × 675)
 
-matplotlib, paper background, ink lines 2 px, one accent series or marker per chart, no gridlines except a faint baseline, direct labels instead of legends, source line bottom left in Plex Mono, `@paradotsol · independent research` bottom right. Times in UTC on the axis, because the sources report UTC.
+matplotlib, paper background, ink lines 2 px, one accent series or marker per chart, no gridlines except a faint baseline, direct labels instead of legends, source line bottom left in Plex Mono, `Prafull Joshi · independent research` bottom right. Times in UTC on the axis, because the sources report UTC.
 
 ## Page
 

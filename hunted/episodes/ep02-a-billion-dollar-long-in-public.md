@@ -46,7 +46,7 @@ The lesson: a public wallet doesn't just show your trade. It shows your size, yo
 
 Privacy is how you trade large positions quietly.
 
-Independent research by @paradotsol. Not an official Avail or ShieldTX post.
+Independent research by Prafull Joshi. Not an official Avail or ShieldTX post.
 
 ## Rebuilt figures (hunted/figures.json, ep2)
 

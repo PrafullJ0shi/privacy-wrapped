@@ -40,7 +40,7 @@ When every liquidation is public, it stops being a private loss and turns into a
 **7/7**
 The lesson: privacy wouldn't have saved these trades. It would have stopped one account's liquidation prices, re-entries and margin top-ups being broadcast to everyone on the other side.
 
-Independent research by @paradotsol. Not an official Avail or ShieldTX post.
+Independent research by Prafull Joshi. Not an official Avail or ShieldTX post.
 
 ## Rebuilt figures (hunted/figures.json, ep4)
 

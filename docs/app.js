@@ -2,7 +2,7 @@
 // anywhere else. Card text mirrors wrapped/cards.py, drawing mirrors wrapped/render.py and DESIGN.md.
 const API = "https://api.hyperliquid.xyz/info";
 const MARKET = { copier_pairs: 1673, median_lag_s: 7.406, p10_lag_s: 0.5862 }; // research/11 m3_value.json
-const FOOTER = "Independent research by @paradotsol · not an official Avail or ShieldTX asset";
+const FOOTER = "Independent research by Prafull Joshi · not an official Avail or ShieldTX asset";
 const METHOD_URL = "prafullj0shi.github.io/privacy-wrapped";
 const C = { ink: "#141413", paper: "#F1EDE4", accent: "#E8462A" };
 const MUTED = { ink: "#9A958B", paper: "#5E5A52", accent: "#141413" };
@@ -119,7 +119,7 @@ function buildCards(label, windowLabel, s, cop) {
     body: "Size, entry and direction were public while it was open. On Hyperliquid, the bigger the position, the more people are watching it.",
     source: "Largest absolute position after any fill, rebuilt from public fills" });
   cards.push({ bg: "ink", kicker: "The point", hero: "Trade without the audience.", headline: "",
-    body: "Privacy layers for Hyperliquid, such as ShieldTX, open each position from a fresh wallet with no public link to your deposit, so a copier can't tell which trades are yours. Independent research by @paradotsol, not an official Avail asset.",
+    body: "Privacy layers for Hyperliquid, such as ShieldTX, open each position from a fresh wallet with no public link to your deposit, so a copier can't tell which trades are yours. Independent research by Prafull Joshi, not an official Avail asset.",
     source: `Method, code and data: ${METHOD_URL}`, final: true });
   cards.forEach((c, i) => { c.index = `${String(i + 1).padStart(2, "0")} / ${String(cards.length).padStart(2, "0")}`; c.footer = FOOTER; });
   return cards;

@@ -2,7 +2,7 @@
 
 A weekly X thread series about public, well-reported Hyperliquid whale hunts and liquidations. Each episode retells one case from the press, rebuilds one or two charts from public price and fill data, lists every source, and ends with what the case says about visibility and privacy.
 
-Independent research by Prafull Joshi (@paradotsol). Not an official Avail or ShieldTX series. Nothing here has been posted.
+Independent research by Prafull Joshi. Not an official Avail or ShieldTX series. Nothing here has been posted.
 
 | # | Episode | Case | Charts |
 | --- | --- | --- | --- |

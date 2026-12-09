@@ -38,7 +38,7 @@ def frame(title, sub, source, panels=1, ratios=None):
     fig.text(0.045, 0.93, title, fontfamily="Bricolage Grotesque", fontweight=800, fontsize=24, color=INK)
     fig.text(0.045, 0.885, sub, fontsize=12, color=MUTED)
     fig.text(0.045, 0.03, source, fontsize=9.5, color=MUTED)
-    fig.text(0.955, 0.945, "@paradotsol · independent research", fontsize=10, color=INK, ha="right", fontweight="medium")
+    fig.text(0.955, 0.945, "Prafull Joshi · independent research", fontsize=10, color=INK, ha="right", fontweight="medium")
     gs = fig.add_gridspec(panels, 1, left=0.085, right=0.955, top=0.84, bottom=0.12, hspace=0.12, height_ratios=ratios)
     axes = [fig.add_subplot(gs[i]) for i in range(panels)]
     for ax in axes:

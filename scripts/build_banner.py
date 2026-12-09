@@ -29,7 +29,7 @@ def make(w, h, path, big):
         y += (88 if big else 70)
     d.rectangle([x, h - pad - 52, w - pad, h - pad - 50], fill=INK)
     d.text((x, h - pad - 34), "Exposure cards and whale-hunt stories, public Hyperliquid data", font=mono(18), fill=INK)
-    d.text((x, h - pad - 8), "Independent research by @paradotsol · not an official Avail or ShieldTX asset", font=mono(15, True), fill="#5E5A52")
+    d.text((x, h - pad - 8), "Independent research by Prafull Joshi · not an official Avail or ShieldTX asset", font=mono(15, True), fill="#5E5A52")
     im.save(path, optimize=True)
     print(path)
 

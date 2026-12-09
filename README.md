@@ -14,7 +14,7 @@
 
 It works like Spotify Wrapped, but for what the public saw rather than what you did. A static web page runs in your browser against the public Hyperliquid info API. A Python CLI does the same from the command line, and with full-market fill files it adds the copier test. The repo also holds **Hunted**, four ready-to-post X threads about well-reported Hyperliquid whale hunts, with charts rebuilt from public fills.
 
-Independent research by Prafull Joshi ([@paradotsol](https://x.com/paradotsol)). Not an official Avail or ShieldTX asset, and not financial advice.
+Independent research by Prafull Joshi ([github.com/PrafullJ0shi](https://github.com/PrafullJ0shi)). Not an official Avail or ShieldTX asset, and not financial advice.
 
 **Live page:** https://prafullj0shi.github.io/privacy-wrapped/
 
